@@ -1,8 +1,8 @@
 === Disable Feeds ===
 Contributors: solarissmoke
 Tags: disable, rss, atom, rdf, feeds
-Requires at least: 3.2
-Tested up to: 3.5
+Requires at least: 3.5
+Tested up to: 3.9
 Stable tag: trunk
 
 Disables all RSS/Atom/RDF feeds on your WordPress site.
@@ -34,6 +34,9 @@ In `Settings -> Reading` you will find an option to turn off redirection and iss
 In `Settings -> Reading` you will find an option to allow global feeds. All other feeds (individual post comments, archives, search, category etc.) will still be disabled.
 
 == Changelog ==
+
+= 1.2.1 =
+* Bugfix: Old WordPress feed URLs were not being redirected.
 
 = 1.2 =
 * Added the option to allow the global post and comment feeds.
